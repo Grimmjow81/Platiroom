@@ -130,7 +130,7 @@ function renderPlatiroom() {
 
   // Big platinum trophy of the chosen style (with the "Platform" style the modern icon is used)
   const trophyImg = createEl('img', 'platiroom-trophy-img');
-  trophyImg.src = `img/${stylePrefix === 'p' ? 'm' : stylePrefix}_platinum.png`;
+  trophyImg.src = `img/${stylePrefix === 'p' ? 'm' : stylePrefix}_platinum.webp`;
   trophyImg.alt = 'Platinum';
   centerPanel.appendChild(trophyImg);
 

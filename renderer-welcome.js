@@ -93,12 +93,16 @@ const toBaseNpwr = (id) => String(id).toUpperCase().replace(/_\d+$/, '');
 // { mine: Set of NPWR ids in My Games, lists: Map of NPWR id -> names of the custom lists that contain it }
 async function findUserGames() {
   const mine = new Set();
+  const completed = new Set();   // in My Games at 100%
   const lists = new Map();
 
   const userGames = await window.api.readLocalJson(DATA_FILES.games);
-  for (const key of Object.keys(userGames || {})) {
+  for (const [key, game] of Object.entries(userGames || {})) {
     if (key.startsWith('__')) continue;   // metadata, not a game
-    extractNpwrIds(key).forEach(id => mine.add(toBaseNpwr(id)));
+    for (const id of extractNpwrIds(key).map(toBaseNpwr)) {
+      mine.add(id);
+      if (game?.progress === 100) completed.add(id);
+    }
   }
 
   // Only the lists that have a tab count: data left over from a deleted tab is not visible to the user
@@ -119,7 +123,7 @@ async function findUserGames() {
     }
   }
 
-  return { mine, lists };
+  return { mine, completed, lists };
 }
 
 // Only the last call may draw: the games are read asynchronously, so an older call can finish after a newer one
@@ -130,7 +134,7 @@ let shutdownRenderId = 0;
 async function renderShutdownList() {
   const renderId = ++shutdownRenderId;
 
-  let userGames = { mine: new Set(), lists: new Map() };
+  let userGames = { mine: new Set(), completed: new Set(), lists: new Map() };
   if (shutdownData) {
     try {
       userGames = await findUserGames();
@@ -170,19 +174,18 @@ async function renderShutdownList() {
       .toUpperCase();
 
     const ids = extractNpwrIds(key).map(toBaseNpwr);
-    const inMyGames = ids.some(id => userGames.mine.has(id));
-    const listNames = [...new Set(ids.flatMap(id => userGames.lists.get(id) || []))];
+	const inMyGames = ids.some(id => userGames.mine.has(id));
+	const isCompleted = ids.some(id => userGames.completed.has(id));
+	const listNames = [...new Set(ids.flatMap(id => userGames.lists.get(id) || []))];
 
-    // The name is a box (red: in My Games, yellow: in a custom list) only if the user has the game;
-    // its tooltip says where, in the same style as the other tooltips
-    const nameEl = createEl('span', 'shutdown-name', parseGameKey(key).title);
-    if (inMyGames) {
-      nameEl.classList.add('in-mygames');
-      nameEl.appendChild(createTooltip('In My Games'));
-    } else if (listNames.length > 0) {
-      nameEl.classList.add('in-custom-list');
-      nameEl.appendChild(createTooltip(`In custom list: ${listNames.join(', ')}`));
-    }
+	const nameEl = createEl('span', 'shutdown-name', parseGameKey(key).title);
+	if (inMyGames) {
+	  nameEl.classList.add(isCompleted ? 'completed' : 'in-mygames');
+	  nameEl.appendChild(createTooltip(isCompleted ? 'In My Games (100%)' : 'In My Games'));
+	} else if (listNames.length > 0) {
+	  nameEl.classList.add('in-custom-list');
+	  nameEl.appendChild(createTooltip(`In custom list: ${listNames.join(', ')}`));
+	}
     const titleEl = createEl('span', 'shutdown-title');
     titleEl.appendChild(nameEl);
 

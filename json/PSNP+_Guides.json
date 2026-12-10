@@ -1725,9 +1725,11 @@
   },
   "Ace Combat 8: Wings of Theve (NPWR45862)": {
     "id": 42831,
-    "R": [5, 2, 150, 0],
+    "R": [5, 3, 100, 2],
     "T": [1, 2, 5, 48],
-    "G": "https://www.powerpyx.com/guide/ace-combat-8-wings-of-theve-trophy-guide-roadmap/"
+    "G": "https://psnprofiles.com/guide/26459",
+    "G2": "https://www.powerpyx.com/guide/ace-combat-8-wings-of-theve-trophy-guide-roadmap/",
+    "W": "https://psnprofiles.com/guide/26470"
   },
   "Ace Combat Assault Horizon (NPWR00312)": {
     "id": 1084,
@@ -1741,6 +1743,12 @@
     "R": [4, 1, 250, 4],
     "T": [0, 1, 1, 13],
     "G": "https://psnprofiles.com/guide/1671"
+  },
+  "Ace Combat Zero: The Belkan War (NPWR48169)": {
+    "id": 42913,
+    "R": [5, 3, 30, 2],
+    "T": [1, 5, 12, 12],
+    "G": "https://psnprofiles.com/guide/26398"
   },
   "Aces of the Luftwaffe (NPWR08188)": {
     "id": 3381,
@@ -2108,6 +2116,12 @@
     "T": [1, 8, 8, 0],
     "G": "https://www.playstationtrophies.org/game/aery-calm-mind/guide/"
   },
+  "Aeterna Lucis (NPWR63429)": {
+    "id": 43553,
+    "R": [5, 1, 15, 2],
+    "T": [1, 3, 16, 20],
+    "G": "https://videogamelog.com/trophy-guides/aeterna-lucis/"
+  },
   "AeternoBlade (NPWR04540)": {
     "id": 3325,
     "R": [4, 2, 27.5, 2],
@@ -2342,6 +2356,11 @@
       "R": [1, 1, 1, 0],
       "T": [0, 0, 0, 3],
       "G": "https://psnprofiles.com/guide/24873"
+    },
+    "Heavenly Spear DLC": {
+      "R": [5, 1, 15, 3],
+      "T": [0, 0, 0, 13],
+      "G": "https://psnprofiles.com/guide/23451"
     },
     "Immortal Pillars DLC": {
       "R": [3, 1, 10, 0],
@@ -8582,9 +8601,11 @@
   },
   "BeamNG.Drive (NPWR60685)": {
     "id": 43153,
-    "R": [2, 1, 25, 0],
+    "R": [2, 1, 25, 3],
     "T": [1, 2, 3, 49],
-    "G": "https://psnprofiles.com/guide/26276"
+    "G": "https://psnprofiles.com/guide/26276",
+    "G2": "https://psnprofiles.com/guide/26345",
+    "W": "https://psnprofiles.com/guide/26514"
   },
   "Bear With Me (NPWR18465)": {
     "id": 9445,
@@ -13147,12 +13168,7 @@
     "R": [6, 1, 10, 4],
     "T": [1, 6, 14, 4],
     "G": "https://www.playstationtrophies.org/game/call-of-duty-modern-warfare-2-2022/guide/",
-    "G2": "https://www.powerpyx.com/guide/call-of-duty-modern-warfare-2-2022-trophy-guide-roadmap/",
-    "Call of Duty Black Ops 6 DLC": {
-      "R": [5, 1, 80, 5],
-      "T": [0, 3, 10, 31],
-      "G": "https://psnprofiles.com/guide/20757"
-    }
+    "G2": "https://www.powerpyx.com/guide/call-of-duty-modern-warfare-2-2022-trophy-guide-roadmap/"
   },
   "Call of Duty: Advanced Warfare (NPWR07096)": {
     "id": 3079,
@@ -13294,11 +13310,24 @@
   },
   "Call of Duty: Black Ops 6 (NPWR44674)": {
     "id": 30119,
-    "R": [4, 1, 80, 5],
+    "R": [5, 1, 80, 5],
     "T": [1, 3, 10, 31],
-    "G": "https://psnprofiles.com/guide/20848",
-    "G2": "https://www.playstationtrophies.org/game/call-of-duty-black-ops-6/guide/",
-    "G3": "https://www.powerpyx.com/guide/call-of-duty-black-ops-6-trophy-guide-roadmap/"
+    "G": "https://psnprofiles.com/guide/20757",
+    "G2": "https://psnprofiles.com/guide/20848",
+    "G3": "https://www.playstationtrophies.org/game/call-of-duty-black-ops-6/guide/",
+    "G4": "https://www.powerpyx.com/guide/call-of-duty-black-ops-6-trophy-guide-roadmap/"
+  },
+  "Call of Duty: Black Ops 6 (NPWR59308)": {
+    "id": 42256,
+    "R": [5, 1, 80, 5],
+    "T": [1, 3, 10, 31],
+    "G": "https://psnprofiles.com/guide/20757"
+  },
+  "Call of Duty: Black Ops 6 (NPWR59311)": {
+    "id": 42257,
+    "R": [5, 1, 80, 5],
+    "T": [1, 3, 10, 31],
+    "G": "https://psnprofiles.com/guide/20757"
   },
   "Call of Duty: Black Ops 7 (NPWR52938)": {
     "id": 38090,
@@ -13595,12 +13624,7 @@
     "G": "https://psnprofiles.com/guide/15414",
     "G2": "https://www.playstationtrophies.org/game/call-of-duty-modern-warfare-2-2022/guide/",
     "G3": "https://www.powerpyx.com/guide/call-of-duty-modern-warfare-2-2022-trophy-guide-roadmap/",
-    "G4": "https://www.powerpyx.com/guide/call-of-duty-modern-warfare-4-2026-trophy-guide-roadmap/",
-    "Call of Duty Black Ops 6 DLC": {
-      "R": [5, 1, 80, 5],
-      "T": [0, 3, 10, 31],
-      "G": "https://psnprofiles.com/guide/20757"
-    }
+    "G4": "https://www.powerpyx.com/guide/call-of-duty-modern-warfare-4-2026-trophy-guide-roadmap/"
   },
   "Call of Duty: Modern Warfare II (NPWR50314)": {
     "id": 35529,
@@ -14223,7 +14247,7 @@
   },
   "Castle Crashers (NPWR16964)": {
     "id": 9654,
-    "R": [5, 1, 20, 6],
+    "R": [6, 1, 20, 6],
     "T": [1, 10, 2, 0],
     "G": "https://psnprofiles.com/guide/9510",
     "G2": "https://www.playstationtrophies.org/game/castle-crashers/guide/"
@@ -15691,24 +15715,38 @@
   },
   "Clash of the Titans (NPWR01126)": {
     "id": 975,
-    "R": [7, 1, 60, 0],
+    "R": [7, 1, 70, 0],
     "T": [1, 2, 12, 34],
     "G": "https://psnprofiles.com/guide/23960",
     "G2": "https://www.playstationtrophies.org/game/clash-of-the-titans/guide/"
   },
   "Clash of the Titans (NPWR01127)": {
     "id": 502,
-    "R": [7, 1, 60, 0],
+    "R": [7, 1, 70, 0],
     "T": [1, 2, 12, 34],
     "G": "https://psnprofiles.com/guide/23960",
     "G2": "https://www.playstationtrophies.org/game/clash-of-the-titans/guide/"
   },
   "Clash of the Titans (NPWR01128)": {
     "id": 520,
-    "R": [7, 1, 60, 0],
+    "R": [7, 1, 70, 0],
     "T": [1, 2, 12, 34],
     "G": "https://psnprofiles.com/guide/23960",
     "G2": "https://www.playstationtrophies.org/game/clash-of-the-titans/guide/"
+  },
+  "Class of Heroes (NPWR38522)": {
+    "id": 26821,
+    "R": [4, 1, 70, 0],
+    "T": [1, 7, 13, 0],
+    "G": "https://psnprofiles.com/guide/26267",
+    "W": "https://psnprofiles.com/guide/26467"
+  },
+  "Class of Heroes (NPWR38523)": {
+    "id": 26744,
+    "R": [4, 1, 70, 0],
+    "T": [1, 7, 13, 0],
+    "G": "https://psnprofiles.com/guide/26267",
+    "W": "https://psnprofiles.com/guide/26467"
   },
   "Class of Heroes 2G (NPWR07631)": {
     "id": 3048,
@@ -16156,6 +16194,16 @@
       "R": [1, 1, 1, 0],
       "T": [0, 0, 0, 3],
       "G": "https://psnprofiles.com/guide/25542"
+    },
+    "Ocean Animals DLC": {
+      "R": [1, 1, 1, 0],
+      "T": [0, 0, 0, 3],
+      "G": "https://psnprofiles.com/guide/26462"
+    },
+    "Silly Animals DLC": {
+      "R": [1, 1, 1, 0],
+      "T": [0, 0, 0, 3],
+      "G": "https://psnprofiles.com/guide/26522"
     },
     "Treasure Adventure DLC": {
       "R": [1, 1, 1, 0],
@@ -17412,15 +17460,29 @@
   },
   "Croc: Legend of the Gobbos (NPWR46013)": {
     "id": 32773,
-    "R": [3, 1, 6, 0],
+    "R": [3, 1, 6, 2],
     "T": [0, 4, 7, 9],
-    "G": "https://psnprofiles.com/guide/22053"
+    "G": "https://psnprofiles.com/guide/22053",
+    "G2": "https://psnprofiles.com/guide/26395"
   },
   "Croc: Legend of the Gobbos (NPWR46014)": {
     "id": 32941,
-    "R": [3, 1, 6, 0],
+    "R": [3, 1, 6, 2],
     "T": [0, 4, 7, 9],
-    "G": "https://psnprofiles.com/guide/22053"
+    "G": "https://psnprofiles.com/guide/22053",
+    "G2": "https://psnprofiles.com/guide/26395"
+  },
+  "Croc: Legend of the Gobbos Platinum Edition (NPWR52525)": {
+    "id": 37499,
+    "R": [4, 1, 8, 2],
+    "T": [1, 5, 9, 22],
+    "G": "https://psnprofiles.com/guide/26395"
+  },
+  "Croc: Legend of the Gobbos Platinum Edition (NPWR52527)": {
+    "id": 37508,
+    "R": [4, 1, 8, 2],
+    "T": [1, 5, 9, 22],
+    "G": "https://psnprofiles.com/guide/26395"
   },
   "Croc's World (NPWR16005)": {
     "id": 8169,
@@ -19324,7 +19386,7 @@
   },
   "Daytona USA (NPWR01815)": {
     "id": 1127,
-    "R": [1, 3, 1, 6],
+    "R": [1, 3, 1, 4],
     "T": [0, 1, 4, 7],
     "G": "https://psnprofiles.com/guide/9268",
     "G2": "https://www.playstationtrophies.org/game/daytona-usa/guide/"
@@ -22477,9 +22539,10 @@
     "R": [6, 3, 200, 5],
     "T": [1, 11, 2, 0],
     "G": "https://psnprofiles.com/guide/6430",
-    "G2": "https://www.playstationtrophies.org/game/destiny-2/guide/",
-    "G3": "https://www.playstationtrophies.org/game/destiny/guide/",
-    "G4": "https://www.powerpyx.com/guide/destiny-2-trophy-guide-roadmap/",
+    "G2": "https://psnprofiles.com/guide/26064",
+    "G3": "https://www.playstationtrophies.org/game/destiny-2/guide/",
+    "G4": "https://www.playstationtrophies.org/game/destiny/guide/",
+    "G5": "https://www.powerpyx.com/guide/destiny-2-trophy-guide-roadmap/",
     "W": "https://www.powerpyx.com/guide/guides/destiny.html",
     "Forsaken DLC": {
       "R": [6, 1, 40, 4],
@@ -22492,9 +22555,10 @@
     "R": [6, 3, 200, 5],
     "T": [1, 11, 2, 0],
     "G": "https://psnprofiles.com/guide/6430",
-    "G2": "https://www.playstationtrophies.org/game/destiny-2/guide/",
-    "G3": "https://www.playstationtrophies.org/game/destiny/guide/",
-    "G4": "https://www.powerpyx.com/guide/destiny-2-trophy-guide-roadmap/",
+    "G2": "https://psnprofiles.com/guide/26064",
+    "G3": "https://www.playstationtrophies.org/game/destiny-2/guide/",
+    "G4": "https://www.playstationtrophies.org/game/destiny/guide/",
+    "G5": "https://www.powerpyx.com/guide/destiny-2-trophy-guide-roadmap/",
     "W": "https://www.powerpyx.com/guide/guides/destiny.html",
     "Forsaken DLC": {
       "R": [6, 1, 40, 4],
@@ -22604,15 +22668,17 @@
   },
   "Detention (NPWR13921)": {
     "id": 6567,
-    "R": [1, 1, 3, 2],
+    "R": [1, 1, 5, 2],
     "T": [0, 2, 2, 4],
-    "G": "https://www.playstationtrophies.org/game/detention-na/guide/"
+    "G": "https://psnprofiles.com/guide/23373",
+    "G2": "https://www.playstationtrophies.org/game/detention-na/guide/"
   },
   "Detention (NPWR14285)": {
     "id": 6890,
-    "R": [1, 1, 3, 2],
+    "R": [1, 1, 5, 2],
     "T": [0, 2, 2, 4],
-    "G": "https://www.playstationtrophies.org/game/detention-na/guide/"
+    "G": "https://psnprofiles.com/guide/23373",
+    "G2": "https://www.playstationtrophies.org/game/detention-na/guide/"
   },
   "Detroit: Become Human (NPWR13872)": {
     "id": 7678,
@@ -23333,6 +23399,7 @@
     "G": "https://psnprofiles.com/guide/12298",
     "G2": "https://psnprofiles.com/guide/24756",
     "G3": "https://www.playstationtrophies.org/game/disco-elysium/guide/",
+    "W": "https://psnprofiles.com/guide/24272",
     "Collage Mode DLC": {
       "R": [1, 1, 1, 0],
       "T": [0, 1, 0, 4],
@@ -23351,6 +23418,7 @@
     "G": "https://psnprofiles.com/guide/12298",
     "G2": "https://psnprofiles.com/guide/24756",
     "G3": "https://www.playstationtrophies.org/game/disco-elysium/guide/",
+    "W": "https://psnprofiles.com/guide/24272",
     "Collage Mode DLC": {
       "R": [1, 1, 1, 0],
       "T": [0, 1, 0, 4],
@@ -27030,7 +27098,7 @@
     "G": "https://psnprofiles.com/guide/21379",
     "G2": "https://www.playstationtrophies.org/game/dynasty-warriors-origins/guide/",
     "Visions of Four Heroes DLC": {
-      "R": [6, 1, 15, 3],
+      "R": [5, 1, 15, 3],
       "T": [0, 0, 1, 11],
       "G": "https://psnprofiles.com/guide/25114"
     }
@@ -29535,6 +29603,7 @@
     "G": "https://psnprofiles.com/guide/207",
     "G2": "https://psnprofiles.com/guide/15637",
     "G3": "https://www.playstationtrophies.org/game/fallout-3/guide/",
+    "W": "https://psnprofiles.com/guide/25925",
     "All DLC": {
       "W": "https://psnprofiles.com/guide/16396"
     },
@@ -34065,13 +34134,23 @@
     "id": 27552,
     "R": [1, 1, 1, 0],
     "T": [0, 2, 3, 2],
-    "G": "https://psnprofiles.com/guide/19651"
+    "G": "https://psnprofiles.com/guide/19651",
+    "2.0 DLC": {
+      "R": [2, 2, 1, 1],
+      "T": [0, 0, 0, 6],
+      "G": "https://psnprofiles.com/guide/25963"
+    }
   },
   "Garten of Banban (NPWR43400)": {
     "id": 27551,
     "R": [1, 1, 1, 0],
     "T": [0, 2, 3, 2],
-    "G": "https://psnprofiles.com/guide/19651"
+    "G": "https://psnprofiles.com/guide/19651",
+    "2.0 DLC": {
+      "R": [2, 2, 1, 1],
+      "T": [0, 0, 0, 6],
+      "G": "https://psnprofiles.com/guide/25963"
+    }
   },
   "Garten of Banban 2 (NPWR43499)": {
     "id": 27423,
@@ -34845,6 +34924,18 @@
     "T": [1, 4, 4, 32],
     "G": "https://psnprofiles.com/guide/13825",
     "G2": "https://www.playstationtrophies.org/game/ghostbusters-the-video-game/guide/"
+  },
+  "Ghosthunter (NPWR43072)": {
+    "id": 27843,
+    "R": [3, 1, 11, 2],
+    "T": [1, 8, 10, 2],
+    "G": "https://psnprofiles.com/guide/26358"
+  },
+  "Ghosthunter (NPWR43073)": {
+    "id": 27842,
+    "R": [3, 1, 11, 2],
+    "T": [1, 8, 10, 2],
+    "G": "https://psnprofiles.com/guide/26358"
   },
   "Ghostrunner (NPWR21724)": {
     "id": 11637,
@@ -35681,6 +35772,12 @@
     "R": [3, 7, 50, 4],
     "T": [1, 3, 11, 30],
     "G": "https://www.playstationtrophies.org/game/godzilla-na-eu-ps4/guide/"
+  },
+  "Godzilla: Destroy all Monsters Melee (NPWR59366)": {
+    "id": 43344,
+    "R": [3, 13, 20, 5],
+    "T": [1, 3, 14, 22],
+    "G": "https://psnprofiles.com/guide/26353"
   },
   "Going Under (NPWR20224)": {
     "id": 11430,
@@ -36538,7 +36635,8 @@
     "T": [1, 4, 10, 26],
     "G": "https://psnprofiles.com/guide/12686",
     "G2": "https://knoef.info/trophy-guides/ps4-guides/green-hell-trophy-guide/",
-    "W": "https://psnprofiles.com/guide/23829"
+    "W": "https://psnprofiles.com/guide/23829",
+    "W2": "https://psnprofiles.com/guide/26174"
   },
   "Green Hell (NPWR23209)": {
     "id": 13087,
@@ -36546,11 +36644,13 @@
     "T": [1, 4, 10, 26],
     "G": "https://psnprofiles.com/guide/12686",
     "G2": "https://knoef.info/trophy-guides/ps4-guides/green-hell-trophy-guide/",
-    "W": "https://psnprofiles.com/guide/23829"
+    "W": "https://psnprofiles.com/guide/23829",
+    "W2": "https://psnprofiles.com/guide/26174"
   },
   "Green Hell (NPWR42840)": {
     "id": 28805,
-    "W": "https://psnprofiles.com/guide/23829"
+    "W": "https://psnprofiles.com/guide/23829",
+    "W2": "https://psnprofiles.com/guide/26174"
   },
   "Green Lantern: Rise of the Manhunters (NPWR01560)": {
     "id": 901,
@@ -40452,6 +40552,12 @@
       "G": "https://psnprofiles.com/guide/18832"
     }
   },
+  "Hot Wheels: Infinite Rush (NPWR43505)": {
+    "id": 42512,
+    "R": [4, 1, 50, 5],
+    "T": [1, 2, 10, 38],
+    "G": "https://psnprofiles.com/guide/26010"
+  },
   "Hot Wheels: World's Best Driver (NPWR04714)": {
     "id": 2128,
     "R": [6.5, 1, 12.5, 2],
@@ -43874,7 +43980,7 @@
       "G": "https://psnprofiles.com/guide/9533"
     },
     "Mech Land Assault DLC": {
-      "R": [3, 1, 3, 0],
+      "R": [10, 50, 10, 0],
       "T": [0, 1, 1, 4],
       "G": "https://psnprofiles.com/guide/9382"
     },
@@ -48385,6 +48491,18 @@
     "R": [8, 1, 40, 3],
     "T": [1, 5, 13, 14],
     "G": "https://psnprofiles.com/guide/7771"
+  },
+  "LocoRoco Midnight Carnival (NPWR28490)": {
+    "id": 21879,
+    "R": [3, 1, 1, 0],
+    "T": [1, 10, 4, 2],
+    "G": "https://psnprofiles.com/guide/25994"
+  },
+  "LocoRoco Midnight Carnival (NPWR28491)": {
+    "id": 21876,
+    "R": [3, 1, 1, 0],
+    "T": [1, 10, 4, 2],
+    "G": "https://psnprofiles.com/guide/25994"
   },
   "Lollipop Chainsaw (NPWR01992)": {
     "id": 1475,
@@ -61853,7 +61971,8 @@
     "R": [10, 13, 150, 4],
     "T": [1, 3, 5, 42],
     "G": "https://psnprofiles.com/guide/11602",
-    "G2": "https://www.playstationtrophies.org/game/persona-4-arena/guide/"
+    "G2": "https://www.playstationtrophies.org/game/persona-4-arena/guide/",
+    "W": "https://psnprofiles.com/guide/26060"
   },
   "Persona 4: Arena Ultimax (NPWR06200)": {
     "id": 2832,
@@ -62165,9 +62284,10 @@
   },
   "Phantom Blade Zero (NPWR62534)": {
     "id": 43245,
-    "R": [4, 1, 35, 2],
+    "R": [4, 1, 40, 2],
     "T": [1, 3, 14, 18],
-    "G": "https://www.powerpyx.com/guide/phantom-blade-zero-trophy-guide-roadmap/"
+    "G": "https://psnprofiles.com/guide/26315",
+    "G2": "https://www.powerpyx.com/guide/phantom-blade-zero-trophy-guide-roadmap/"
   },
   "Phantom Brave: The Lost Hero (NPWR41856)": {
     "id": 31657,
@@ -68143,6 +68263,12 @@
     "T": [1, 4, 13, 16],
     "G": "https://psnprofiles.com/guide/23017"
   },
+  "Remothered: Red Nun's Legacy (NPWR60299)": {
+    "id": 43175,
+    "R": [2, 1, 10, 2],
+    "T": [1, 4, 15, 14],
+    "G": "https://psnprofiles.com/guide/26330"
+  },
   "Remothered: Tormented Fathers (NPWR14638)": {
     "id": 7898,
     "R": [3, 1, 5, 2],
@@ -72222,9 +72348,10 @@
   },
   "Samurai Shodown V Special (NPWR13489)": {
     "id": 6603,
-    "R": [3, 18, 5, 4],
+    "R": [2, 18, 3, 4],
     "T": [0, 0, 3, 15],
-    "G": "https://www.playstationtrophies.org/game/samurai-shodown-v-special/guide/"
+    "G": "https://psnprofiles.com/guide/25571",
+    "G2": "https://www.playstationtrophies.org/game/samurai-shodown-v-special/guide/"
   },
   "Samurai Shodown VI (NPWR10912)": {
     "id": 5598,
@@ -74878,9 +75005,10 @@
   },
   "Sker Ritual (NPWR41243)": {
     "id": 26381,
-    "R": [6, 1, 30, 0],
+    "R": [6, 12, 35, 2],
     "T": [1, 1, 17, 28],
-    "G": "https://knoef.info/trophy-guides/ps5/sker-ritual-trophy-guide/"
+    "G": "https://psnprofiles.com/guide/26192",
+    "G2": "https://knoef.info/trophy-guides/ps5/sker-ritual-trophy-guide/"
   },
   "Sketchcross (NPWR08060)": {
     "id": 3525,
@@ -84473,6 +84601,18 @@
     "T": [0, 0, 1, 19],
     "G": "https://psnprofiles.com/guide/16521"
   },
+  "The Backrooms (NPWR50164)": {
+    "id": 41571,
+    "R": [1, 2, 1, 3],
+    "T": [1, 11, 0, 0],
+    "G": "https://psnprofiles.com/guide/25616"
+  },
+  "The Backrooms (NPWR60700)": {
+    "id": 41575,
+    "R": [1, 2, 1, 3],
+    "T": [1, 11, 0, 0],
+    "G": "https://psnprofiles.com/guide/25616"
+  },
   "The Banner Saga (NPWR09018)": {
     "id": 4205,
     "R": [5, 2, 15, 2],
@@ -84595,6 +84735,11 @@
     "T": [1, 2, 2, 54],
     "G": "https://psnprofiles.com/guide/4064",
     "G2": "https://www.playstationtrophies.org/game/binding-of-isaac-na/guide/",
+    "The Binding of Isaac: Afterbirth DLC": {
+      "R": [6, 1, 90, 0],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/24201"
+    },
     "The Binding of Isaac: Afterbirth+ DLC": {
       "R": [8, 50, 50, 0],
       "T": [0, 1, 1, 5],
@@ -84612,6 +84757,11 @@
     "T": [1, 2, 2, 54],
     "G": "https://psnprofiles.com/guide/4064",
     "G2": "https://www.playstationtrophies.org/game/binding-of-isaac-na/guide/",
+    "The Binding of Isaac: Afterbirth DLC": {
+      "R": [6, 1, 90, 0],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/24201"
+    },
     "The Binding of Isaac: Afterbirth+ DLC": {
       "R": [8, 50, 50, 0],
       "T": [0, 1, 1, 5],
@@ -84629,6 +84779,11 @@
     "T": [1, 2, 2, 54],
     "G": "https://psnprofiles.com/guide/4064",
     "G2": "https://www.playstationtrophies.org/game/binding-of-isaac-na/guide/",
+    "The Binding of Isaac: Afterbirth DLC": {
+      "R": [6, 1, 90, 0],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/24201"
+    },
     "The Binding of Isaac: Afterbirth+ DLC": {
       "R": [8, 50, 50, 0],
       "T": [0, 1, 1, 5],
@@ -84646,6 +84801,11 @@
     "T": [1, 2, 2, 54],
     "G": "https://psnprofiles.com/guide/4064",
     "G2": "https://www.playstationtrophies.org/game/binding-of-isaac-na/guide/",
+    "The Binding of Isaac: Afterbirth DLC": {
+      "R": [6, 1, 90, 0],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/24201"
+    },
     "The Binding of Isaac: Afterbirth+ DLC": {
       "R": [8, 50, 50, 0],
       "T": [0, 1, 1, 5],
@@ -84663,6 +84823,11 @@
     "T": [1, 2, 2, 54],
     "G": "https://psnprofiles.com/guide/4064",
     "G2": "https://www.playstationtrophies.org/game/binding-of-isaac-na/guide/",
+    "The Binding of Isaac: Afterbirth DLC": {
+      "R": [6, 1, 90, 0],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/24201"
+    },
     "The Binding of Isaac: Afterbirth+ DLC": {
       "R": [8, 50, 50, 0],
       "T": [0, 1, 1, 5],
@@ -84913,6 +85078,11 @@
     "G2": "https://platget.com/guides/the-callisto-protocol-trophy-guide/",
     "G3": "https://www.playstationtrophies.org/game/the-callisto-protocol/guide/",
     "G4": "https://www.powerpyx.com/guide/the-callisto-protocol-trophy-guide-roadmap/",
+    "Final Transmission DLC": {
+      "R": [3, 1, 2, 2],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/26466"
+    },
     "Hardcore Mode DLC": {
       "R": [5, 2, 12, 0],
       "T": [0, 0, 0, 3],
@@ -84932,6 +85102,11 @@
     "G2": "https://platget.com/guides/the-callisto-protocol-trophy-guide/",
     "G3": "https://www.playstationtrophies.org/game/the-callisto-protocol/guide/",
     "G4": "https://www.powerpyx.com/guide/the-callisto-protocol-trophy-guide-roadmap/",
+    "Final Transmission DLC": {
+      "R": [3, 1, 2, 2],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/26466"
+    },
     "Hardcore Mode DLC": {
       "R": [5, 2, 12, 0],
       "T": [0, 0, 0, 3],
@@ -84951,6 +85126,11 @@
     "G2": "https://platget.com/guides/the-callisto-protocol-trophy-guide/",
     "G3": "https://www.playstationtrophies.org/game/the-callisto-protocol/guide/",
     "G4": "https://www.powerpyx.com/guide/the-callisto-protocol-trophy-guide-roadmap/",
+    "Final Transmission DLC": {
+      "R": [3, 1, 2, 2],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/26466"
+    },
     "Hardcore Mode DLC": {
       "R": [5, 2, 12, 0],
       "T": [0, 0, 0, 3],
@@ -84970,6 +85150,11 @@
     "G2": "https://platget.com/guides/the-callisto-protocol-trophy-guide/",
     "G3": "https://www.playstationtrophies.org/game/the-callisto-protocol/guide/",
     "G4": "https://www.powerpyx.com/guide/the-callisto-protocol-trophy-guide-roadmap/",
+    "Final Transmission DLC": {
+      "R": [3, 1, 2, 2],
+      "T": [0, 1, 1, 5],
+      "G": "https://psnprofiles.com/guide/26466"
+    },
     "Hardcore Mode DLC": {
       "R": [5, 2, 12, 0],
       "T": [0, 0, 0, 3],
@@ -91968,6 +92153,12 @@
     "T": [0, 0, 4, 13],
     "G": "https://www.playstationtrophies.org/game/towerfall-ascension/guide/"
   },
+  "Towers of Aghasba (NPWR42029)": {
+    "id": 30665,
+    "R": [3, 1, 50, 1],
+    "T": [1, 4, 15, 15],
+    "G": "https://psnprofiles.com/guide/24367"
+  },
   "Townsmen VR (NPWR30142)": {
     "id": 21112,
     "R": [3, 1, 18, 0],
@@ -97496,6 +97687,12 @@
     "G": "https://knoef.info/trophy-guides/ps4-guides/where-the-bees-make-honey-trophy-guide/",
     "G2": "https://www.playstationtrophies.org/game/where-the-bees-make-honey/guide/"
   },
+  "Where the Seeds Fall (NPWR61556)": {
+    "id": 43359,
+    "R": [4, 2, 6, 0],
+    "T": [0, 5, 5, 6],
+    "G": "https://psnprofiles.com/guide/26347"
+  },
   "Where the Water Tastes Like Wine (NPWR18762)": {
     "id": 10058,
     "R": [1, 1, 10, 1],
@@ -98533,7 +98730,7 @@
   },
   "Wolfenstein: Youngblood (NPWR16431)": {
     "id": 9408,
-    "R": [3, 1, 40, 5],
+    "R": [3, 1, 50, 5],
     "T": [1, 1, 5, 54],
     "G": "https://psnprofiles.com/guide/8975",
     "G2": "https://www.powerpyx.com/guide/wolfenstein-youngblood-trophy-guide-roadmap/"
@@ -103770,6 +103967,13 @@
     "T": [1, 5, 10, 20],
     "G": "https://psnprofiles.com/guide/8216"
   },
+  "剣と魔法と学園モノ。Anniversary Edition (NPWR38401)": {
+    "id": 27079,
+    "R": [4, 1, 70, 0],
+    "T": [1, 7, 13, 0],
+    "G": "https://psnprofiles.com/guide/26267",
+    "W": "https://psnprofiles.com/guide/26467"
+  },
   "劍與魔法與學園任務 (NPWR30431)": {
     "id": 17980,
     "R": [5, 1, 35, 0],
@@ -105361,6 +105565,12 @@
     "G": "https://psnprofiles.com/guide/3415",
     "G2": "https://www.playstationtrophies.org/game/dengeki-bunko-fighting-climax-na/guide/",
     "G3": "https://www.playstationtrophies.org/game/dengeki-bunko-fighting-climax-ignition/guide/"
+  },
+  "風雨来記3 (NPWR07959)": {
+    "id": 3360,
+    "R": [5, 10, 80, 2],
+    "T": [1, 5, 12, 11],
+    "G": "https://psnprofiles.com/guide/24274"
   },
   "魔壊神トリリオン (NPWR07835)": {
     "id": 3712,

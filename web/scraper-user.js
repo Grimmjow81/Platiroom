@@ -80,6 +80,10 @@ export function stringifyWithCompactArrays(obj) {
   return json;
 }
 
+function cleanName(name) {
+  return String(name ?? '').replace(/[®©™℠]/g, '').replace(/\s+/g, ' ').trim();
+}
+
 // Calculate PSN account level based on total accumulated trophies
 function calculateAccountLevel(plat, gold, silver, bronze) {
   const trophies = [plat, gold, silver, bronze];
@@ -423,7 +427,7 @@ async function fetchTrophyDetails({ psn, auth, apiNpwrId, platforms, log }) {
 
       return {
         gId,
-        gName,
+        gName: cleanName(gName),
         progress: groupProgress,
         gRange: [bounds.start, bounds.end],
         dT: bounds.totalCount,

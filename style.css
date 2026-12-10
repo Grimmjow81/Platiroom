@@ -70,6 +70,22 @@ body {
 .silver { color: var(--silver); }
 .bronze { color: var(--bronze); }
 
+/* No text/object selection, except where the user has to type or copy */
+body {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input[type="text"],
+textarea,
+.scraping-log {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+img {
+  -webkit-user-drag: none;   /* images cannot be dragged around */
+}
 
 /* ==========================================================================
    2. BUTTONS
@@ -1264,6 +1280,7 @@ button.disabled {
 .guide-stats-badge,
 .shutdown-item,
 .shutdown-name.in-mygames,
+.shutdown-name.completed,
 .shutdown-name.in-custom-list,
 .badge-unobtainable,
 .badge-shutdown {
@@ -1281,6 +1298,7 @@ button.disabled {
 
 /* Box in the style of .db-badge, with white text */
 .shutdown-name.in-mygames,
+.shutdown-name.completed,
 .shutdown-name.in-custom-list {
   display: inline-block;
   padding: 2px 6px;
@@ -1290,6 +1308,7 @@ button.disabled {
   cursor: help;
 }
 
+.shutdown-name.completed { background-color: #28a745; }
 .shutdown-name.in-mygames { background-color: #dc3545; }
 .shutdown-name.in-custom-list {
   background-color: #e0a800;

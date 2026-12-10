@@ -1,6 +1,6 @@
 [package]
 name = "Platiroom"
-version = "1.2.0"
+version = "1.2.1"
 description = "Platiroom - PSN trophy manager"
 edition = "2021"
 

@@ -1046,7 +1046,7 @@
       "G": "https://psnprofiles.com/guide/13157"
     },
     "AHIT:SealTheDeal DLC": {
-      "R": [7, 1, 20, 2],
+      "R": [9, 1, 20, 2],
       "T": [0, 1, 2, 3],
       "G": "https://psnprofiles.com/guide/12055"
     }
@@ -9323,6 +9323,11 @@
       "R": [6, 7, 5, 2],
       "T": [0, 0, 1, 11],
       "G": "https://psnprofiles.com/guide/12471"
+    },
+    "Legacy Edition DLC": {
+      "R": [3, 1, 5, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26573"
     }
   },
   "BioShock (NPWR00607)": {
@@ -9339,6 +9344,11 @@
       "R": [6, 7, 5, 2],
       "T": [0, 0, 1, 11],
       "G": "https://psnprofiles.com/guide/12471"
+    },
+    "Legacy Edition DLC": {
+      "R": [3, 1, 5, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26573"
     }
   },
   "BioShock (NPWR10264)": {
@@ -9355,6 +9365,11 @@
       "R": [6, 7, 5, 2],
       "T": [0, 0, 1, 11],
       "G": "https://psnprofiles.com/guide/12471"
+    },
+    "Legacy Edition DLC": {
+      "R": [3, 1, 5, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26573"
     }
   },
   "BioShock (NPWR20834)": {
@@ -9371,6 +9386,11 @@
       "R": [6, 7, 5, 2],
       "T": [0, 0, 1, 11],
       "G": "https://psnprofiles.com/guide/12471"
+    },
+    "Legacy Edition DLC": {
+      "R": [3, 1, 5, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26573"
     }
   },
   "BioShock (NPWR20835)": {
@@ -9387,6 +9407,11 @@
       "R": [6, 7, 5, 2],
       "T": [0, 0, 1, 11],
       "G": "https://psnprofiles.com/guide/12471"
+    },
+    "Legacy Edition DLC": {
+      "R": [3, 1, 5, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26573"
     }
   },
   "BioShock 2 (NPWR00722)": {
@@ -9400,6 +9425,11 @@
     "G5": "https://www.playstationtrophies.org/game/bioshock-2-ps4/guide/",
     "W": "https://psnprofiles.com/guide/24395",
     "W2": "https://www.powerpyx.com/guide/guides/bioshock_2.html",
+    "Legacy Edition DLC": {
+      "R": [4, 2, 12, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26610"
+    },
     "Minerva's Den DLC": {
       "R": [2, 1, 5, 2],
       "T": [0, 0, 3, 5],
@@ -9427,6 +9457,11 @@
     "G5": "https://www.playstationtrophies.org/game/bioshock-2-ps4/guide/",
     "W": "https://psnprofiles.com/guide/24395",
     "W2": "https://www.powerpyx.com/guide/guides/bioshock_2.html",
+    "Legacy Edition DLC": {
+      "R": [4, 2, 12, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26610"
+    },
     "Minerva's Den DLC": {
       "R": [2, 1, 5, 2],
       "T": [0, 0, 3, 5],
@@ -9454,6 +9489,11 @@
     "G5": "https://www.playstationtrophies.org/game/bioshock-2-ps4/guide/",
     "W": "https://psnprofiles.com/guide/24395",
     "W2": "https://www.powerpyx.com/guide/guides/bioshock_2.html",
+    "Legacy Edition DLC": {
+      "R": [4, 2, 12, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26610"
+    },
     "Minerva's Den DLC": {
       "R": [2, 1, 5, 2],
       "T": [0, 0, 3, 5],
@@ -9481,6 +9521,11 @@
     "G5": "https://www.playstationtrophies.org/game/bioshock-2-ps4/guide/",
     "W": "https://psnprofiles.com/guide/24395",
     "W2": "https://www.powerpyx.com/guide/guides/bioshock_2.html",
+    "Legacy Edition DLC": {
+      "R": [4, 2, 12, 2],
+      "T": [0, 0, 3, 0],
+      "G": "https://psnprofiles.com/guide/26610"
+    },
     "Minerva's Den DLC": {
       "R": [2, 1, 5, 2],
       "T": [0, 0, 3, 5],
@@ -19157,6 +19202,13 @@
     "G2": "https://knoef.info/trophy-guides/ps4-guides/date-a-live-rio-reincarnation-trophy-guide/",
     "G3": "https://www.playstationtrophies.org/game/date-a-live-rio-reincarnation-hd-ps4/guide/",
     "G4": "https://www.playstationtrophies.org/game/date-a-live-rio-reincarnation-na/guide/"
+  },
+  "Date Everything! (NPWR43762)": {
+    "id": 34216,
+    "R": [7, 4, 100, 3],
+    "T": [1, 4, 6, 32],
+    "G": "https://psnprofiles.com/guide/26113",
+    "W": "https://psnprofiles.com/guide/26114"
   },
   "Dating Life: Miley X Emily (NPWR25317)": {
     "id": 13597,
@@ -29388,6 +29440,13 @@
     "T": [0, 1, 1, 11],
     "G": "https://psnprofiles.com/guide/6471"
   },
+  "Fade to Silence (NPWR15879)": {
+    "id": 9038,
+    "R": [3, 1, 25, 2],
+    "T": [1, 3, 9, 30],
+    "G": "https://psnprofiles.com/guide/26496",
+    "W": "https://psnprofiles.com/guide/26473"
+  },
   "Faery: Legends of Avalon (NPWR01454)": {
     "id": 718,
     "R": [1, 1, 18, 2],
@@ -29808,10 +29867,11 @@
   },
   "Fantasy Friends (NPWR21769)": {
     "id": 11714,
-    "R": [1, 1, 5, 0],
+    "R": [2, 1, 7, 1],
     "T": [0, 1, 3, 9],
-    "G": "https://knoef.info/trophy-guides/ps4-guides/fantasy-friends-trophy-guide/",
-    "G2": "https://www.playstationtrophies.org/game/fantasy-friends/guide/"
+    "G": "https://psnprofiles.com/guide/26530",
+    "G2": "https://knoef.info/trophy-guides/ps4-guides/fantasy-friends-trophy-guide/",
+    "G3": "https://www.playstationtrophies.org/game/fantasy-friends/guide/"
   },
   "Fantasy Friends: Under the Sea (NPWR24813)": {
     "id": 14311,
@@ -36245,10 +36305,11 @@
   },
   "Grand Theft Auto VI (NPWR21085)": {
     "id": 43531,
-    "R": [7, 1, 200, 2],
+    "R": [5, 1, 225, 3],
     "T": [1, 2, 6, 46],
-    "G": "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/",
-    "G2": "https://www.powerpyx.com/guide/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    "G": "https://psnprofiles.com/guide/26440",
+    "G2": "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/",
+    "G3": "https://www.powerpyx.com/guide/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
   },
   "Grand Theft Auto: San Andreas (NPWR08691)": {
     "id": 4118,
@@ -44085,6 +44146,12 @@
     "T": [1, 3, 11, 27],
     "G": "https://www.playstationtrophies.org/game/just-dance-2017-ps4/guide/"
   },
+  "Just Dance 2019 (NPWR15847)": {
+    "id": 8348,
+    "R": [6, 1, 50, 5],
+    "T": [1, 4, 9, 24],
+    "G": "https://psnprofiles.com/guide/23219"
+  },
   "Just Dance 2021 (NPWR21574)": {
     "id": 11804,
     "R": [6, 1, 40, 5],
@@ -44717,6 +44784,11 @@
     "R": [6, 1, 45, 5],
     "T": [1, 6, 7, 20],
     "G": "https://psnprofiles.com/guide/23995",
+    "Cold Rage Update DLC": {
+      "R": [3, 1, 20, 0],
+      "T": [0, 0, 0, 3],
+      "G": "https://psnprofiles.com/guide/26503"
+    },
     "Onslaught Update DLC": {
       "R": [2, 1, 1, 0],
       "T": [0, 0, 1, 0],
@@ -45531,6 +45603,12 @@
     "R": [4, 1, 7, 0],
     "T": [1, 8, 5, 12],
     "G": "https://knoef.info/trophy-guides/ps5/knight-vs-giant-the-broken-excalibur-trophy-guide/"
+  },
+  "Knight's Retreat (NPWR22742)": {
+    "id": 12299,
+    "R": [5, 1, 2, 0],
+    "T": [1, 5, 14, 8],
+    "G": "https://psnprofiles.com/guide/26493"
   },
   "Knights and Bikes (NPWR17929)": {
     "id": 9454,
@@ -49523,7 +49601,7 @@
     "G3": "https://www.powerpyx.com/guide/mafia-the-old-country-trophy-guide-roadmap/",
     "G4": "trophy-tom/mafia-the-old-country-trophy-guide/",
     "FREE RIDE DLC": {
-      "R": [5, 1, 15, 0],
+      "R": [3, 1, 15, 0],
       "T": [0, 0, 1, 4],
       "G": "https://psnprofiles.com/guide/23817"
     },
@@ -52869,6 +52947,11 @@
       "T": [0, 0, 0, 1],
       "G": "https://psnprofiles.com/guide/25444"
     },
+    "Expansion  23 DLC": {
+      "R": [3, 1, 1, 0],
+      "T": [0, 0, 0, 1],
+      "G": "https://psnprofiles.com/guide/26290"
+    },
     "Expansion  3 DLC": {
       "R": [3, 1, 2, 1],
       "T": [0, 1, 2, 1],
@@ -52994,6 +53077,11 @@
       "R": [2, 1, 1, 0],
       "T": [0, 0, 0, 1],
       "G": "https://psnprofiles.com/guide/25444"
+    },
+    "Expansion  23 DLC": {
+      "R": [3, 1, 1, 0],
+      "T": [0, 0, 0, 1],
+      "G": "https://psnprofiles.com/guide/26290"
     },
     "Expansion  3 DLC": {
       "R": [3, 1, 2, 1],
@@ -53121,6 +53209,11 @@
       "T": [0, 0, 0, 1],
       "G": "https://psnprofiles.com/guide/25444"
     },
+    "Expansion  23 DLC": {
+      "R": [3, 1, 1, 0],
+      "T": [0, 0, 0, 1],
+      "G": "https://psnprofiles.com/guide/26290"
+    },
     "Expansion  3 DLC": {
       "R": [3, 1, 2, 1],
       "T": [0, 1, 2, 1],
@@ -53202,6 +53295,11 @@
       "R": [2, 1, 1, 0],
       "T": [0, 0, 0, 1],
       "G": "https://psnprofiles.com/guide/25444"
+    },
+    "Expansion  23 DLC": {
+      "R": [3, 1, 1, 0],
+      "T": [0, 0, 0, 1],
+      "G": "https://psnprofiles.com/guide/26290"
     },
     "Expansion  3 DLC": {
       "R": [3, 1, 2, 1],
@@ -53326,6 +53424,11 @@
       "R": [2, 1, 1, 0],
       "T": [0, 0, 0, 1],
       "G": "https://psnprofiles.com/guide/25444"
+    },
+    "Expansion  23 DLC": {
+      "R": [3, 1, 1, 0],
+      "T": [0, 0, 0, 1],
+      "G": "https://psnprofiles.com/guide/26290"
     },
     "Expansion  3 DLC": {
       "R": [3, 1, 2, 1],
@@ -60791,6 +60894,11 @@
       "T": [0, 1, 0, 0],
       "G": "https://psnprofiles.com/guide/24000"
     },
+    "Side by Side DLC": {
+      "R": [4, 1, 2, 0],
+      "T": [0, 0, 1, 8],
+      "G": "https://psnprofiles.com/guide/26556"
+    },
     "Terraria Takeover DLC": {
       "R": [4, 1, 5, 0],
       "T": [0, 0, 1, 11],
@@ -67078,6 +67186,13 @@
     "G2": "https://www.playstationtrophies.org/game/random-heroes-gold-edition-na-vita/guide/",
     "G3": "https://www.playstationtrophies.org/game/random-heroes-gold-edition-na-ps4/guide/"
   },
+  "Ranger’s Path: National Park Simulator (NPWR61110)": {
+    "id": 43192,
+    "R": [3, 1, 30, 0],
+    "T": [1, 9, 4, 2],
+    "G": "https://psnprofiles.com/guide/26406",
+    "W": "https://psnprofiles.com/guide/26458"
+  },
   "Rango (NPWR01674)": {
     "id": 793,
     "R": [2, 1, 8, 0],
@@ -67116,6 +67231,20 @@
     "G": "https://psnprofiles.com/guide/4315",
     "G2": "trophy-tom/ratchet-clank-2016-trophy-guide/",
     "W": "https://www.powerpyx.com/guide/guides/ratchet-and-clank-2016-trophy-guide.html"
+  },
+  "Ratchet & Clank (NPWR53629)": {
+    "id": 43928,
+    "R": [4, 2, 15, 1],
+    "T": [1, 7, 11, 6],
+    "G": "https://psnprofiles.com/guide/26559",
+    "G2": "https://psnprofiles.com/guide/26565"
+  },
+  "Ratchet & Clank (NPWR53630)": {
+    "id": 43938,
+    "R": [4, 2, 15, 1],
+    "T": [1, 7, 11, 6],
+    "G": "https://psnprofiles.com/guide/26559",
+    "G2": "https://psnprofiles.com/guide/26565"
   },
   "Ratchet & Clank 2: Going Commando (NPWR02346)": {
     "id": 1470,
@@ -67298,37 +67427,54 @@
     "G2": "https://www.playstationtrophies.org/game/rayman-legends-vita/guide/",
     "G3": "https://www.playstationtrophies.org/game/rayman-legends/guide/"
   },
+  "Rayman Legends Retold (NPWR57004)": {
+    "id": 43701,
+    "R": [4, 1, 20, 5],
+    "T": [1, 2, 10, 38],
+    "G": "https://psnprofiles.com/guide/26497",
+    "G2": "https://psnprofiles.com/guide/26512"
+  },
   "Rayman Origins (NPWR02249)": {
     "id": 1174,
     "R": [8, 1, 35, 0],
     "T": [1, 5, 9, 22],
     "G": "https://psnprofiles.com/guide/13374",
-    "G2": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
-    "G3": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
+    "G2": "https://psnprofiles.com/guide/26507",
+    "G3": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
+    "G4": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
   },
   "Rayman Origins (NPWR02836)": {
     "id": 1423,
     "R": [8, 1, 35, 0],
     "T": [1, 5, 9, 22],
     "G": "https://psnprofiles.com/guide/13374",
-    "G2": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
-    "G3": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
+    "G2": "https://psnprofiles.com/guide/26507",
+    "G3": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
+    "G4": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
   },
   "Rayman Origins (NPWR02839)": {
     "id": 1234,
     "R": [8, 1, 35, 0],
     "T": [1, 5, 9, 22],
     "G": "https://psnprofiles.com/guide/13374",
-    "G2": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
-    "G3": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
+    "G2": "https://psnprofiles.com/guide/26507",
+    "G3": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
+    "G4": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
   },
   "Rayman Origins (NPWR03003)": {
     "id": 1317,
     "R": [8, 1, 35, 0],
     "T": [1, 5, 9, 22],
     "G": "https://psnprofiles.com/guide/13374",
-    "G2": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
-    "G3": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
+    "G2": "https://psnprofiles.com/guide/26507",
+    "G3": "https://www.playstationtrophies.org/game/rayman-origins-vita/guide/",
+    "G4": "https://www.playstationtrophies.org/game/rayman-origins/guide/"
+  },
+  "Rayman Origins (NPWR57645)": {
+    "id": 43614,
+    "R": [5, 2, 20, 0],
+    "T": [1, 4, 10, 24],
+    "G": "https://psnprofiles.com/guide/26507"
   },
   "Rayman: 30th Anniversary Edition (NPWR55993)": {
     "id": 39817,
@@ -69039,6 +69185,32 @@
     "T": [1, 7, 9, 10],
     "G": "https://psnprofiles.com/guide/19339",
     "W": "https://psnprofiles.com/guide/19340"
+  },
+  "Revenge of the Savage Planet (NPWR41442)": {
+    "id": 33567,
+    "R": [3, 1, 15, 1],
+    "T": [1, 4, 5, 33],
+    "G": "https://psnprofiles.com/guide/25850",
+    "W": "https://psnprofiles.com/guide/26372",
+    "W2": "https://psnprofiles.com/guide/26511",
+    "D.I.A.P.E.R. Program DLC": {
+      "R": [2, 1, 1, 1],
+      "T": [0, 0, 5, 0],
+      "G": "https://psnprofiles.com/guide/25851"
+    }
+  },
+  "Revenge of the Savage Planet (NPWR48431)": {
+    "id": 34492,
+    "R": [3, 1, 15, 1],
+    "T": [1, 4, 5, 33],
+    "G": "https://psnprofiles.com/guide/25850",
+    "W": "https://psnprofiles.com/guide/26372",
+    "W2": "https://psnprofiles.com/guide/26511",
+    "D.I.A.P.E.R. Program DLC": {
+      "R": [2, 1, 1, 1],
+      "T": [0, 0, 5, 0],
+      "G": "https://psnprofiles.com/guide/25851"
+    }
   },
   "Revenge of the Wounded Dragons (NPWR00527)": {
     "id": 315,
@@ -73860,6 +74032,18 @@
     "G": "https://www.playstationtrophies.org/game/shantae-riskys-revenge-directors-cut/guide/",
     "G2": "https://www.playstationtrophies.org/game/shantae-risky-revenge/guide/"
   },
+  "Shaolin vs Wutang (NPWR23441)": {
+    "id": 14683,
+    "R": [2, 30, 15, 3],
+    "T": [0, 1, 2, 9],
+    "G": "https://psnprofiles.com/guide/26471"
+  },
+  "Shaolin vs Wutang (NPWR23442)": {
+    "id": 14426,
+    "R": [2, 30, 15, 3],
+    "T": [0, 1, 2, 9],
+    "G": "https://psnprofiles.com/guide/26471"
+  },
   "Shape of the World (NPWR15855)": {
     "id": 7741,
     "R": [1, 3, 10, 2],
@@ -78468,7 +78652,7 @@
   },
   "Squirrel with a Gun (NPWR43185)": {
     "id": 30006,
-    "R": [2, 1, 6, 0],
+    "R": [3, 1, 10, 0],
     "T": [1, 8, 7, 4],
     "G": "https://psnprofiles.com/guide/20920"
   },
@@ -85177,7 +85361,8 @@
     "id": 29164,
     "R": [3, 2, 25, 3],
     "T": [1, 4, 15, 13],
-    "G": "https://psnprofiles.com/guide/20477"
+    "G": "https://psnprofiles.com/guide/20477",
+    "W": "https://psnprofiles.com/guide/25356"
   },
   "The Castle Game (NPWR08524)": {
     "id": 3754,
@@ -94881,6 +95066,11 @@
       "T": [0, 1, 3, 1],
       "G": "https://psnprofiles.com/guide/20366"
     },
+    "Biggus Discus DLC": {
+      "R": [4, 6, 3, 0],
+      "T": [0, 0, 0, 12],
+      "G": "https://psnprofiles.com/guide/26558"
+    },
     "Bonus and Challenge Stages DLC": {
       "R": [4, 5, 3, 0],
       "T": [0, 1, 3, 1],
@@ -95034,6 +95224,11 @@
       "T": [0, 1, 3, 1],
       "G": "https://psnprofiles.com/guide/20366"
     },
+    "Biggus Discus DLC": {
+      "R": [4, 6, 3, 0],
+      "T": [0, 0, 0, 12],
+      "G": "https://psnprofiles.com/guide/26558"
+    },
     "Bonus and Challenge Stages DLC": {
       "R": [4, 5, 3, 0],
       "T": [0, 1, 3, 1],
@@ -95186,6 +95381,11 @@
       "R": [3, 4, 3, 1],
       "T": [0, 1, 3, 1],
       "G": "https://psnprofiles.com/guide/20366"
+    },
+    "Biggus Discus DLC": {
+      "R": [4, 6, 3, 0],
+      "T": [0, 0, 0, 12],
+      "G": "https://psnprofiles.com/guide/26558"
     },
     "Bonus and Challenge Stages DLC": {
       "R": [4, 5, 3, 0],
@@ -101366,6 +101566,18 @@
     "T": [1, 6, 13, 8],
     "G": "https://psnprofiles.com/guide/12000",
     "G2": "https://www.playstationtrophies.org/game/zombieland-double-tap-road-trip/guide/"
+  },
+  "Zombies Overloaded (NPWR52062)": {
+    "id": 33693,
+    "R": [3, 20, 4, 0],
+    "T": [1, 8, 4, 8],
+    "G": "https://psnprofiles.com/guide/26475"
+  },
+  "Zombies Overloaded (NPWR52063)": {
+    "id": 33692,
+    "R": [3, 20, 4, 0],
+    "T": [1, 8, 4, 8],
+    "G": "https://psnprofiles.com/guide/26475"
   },
   "Zombies Ruined My Day (NPWR22187)": {
     "id": 11567,
